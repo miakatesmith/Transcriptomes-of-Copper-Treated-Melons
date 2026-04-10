@@ -1,0 +1,6 @@
+1. Download all files
+2. Run fastqc
+3. Low quality read removal w/ fastp
+4. Map reads to melon reference genome w/ Hisat2
+5. Calculate FPKM
+6. Use DC2 to find differentially expressed genes
